@@ -1,0 +1,52 @@
+
+[
+  {
+    "id": 1,
+    "category": "engagement",
+    "title": "Engagement event planning",
+    "content": "An engagement event requires planning the function hall, guest list, catering, decoration, photography, schedule and total budget. Confirm the venue capacity and facilities before making a booking.",
+    "tags": ["engagement", "function", "planning", "guests"]
+  },
+  {
+    "id": 2,
+    "category": "wedding",
+    "title": "Wedding planning",
+    "content": "Wedding planning includes venue selection, guest management, food arrangements, stage decoration, photography, videography and event scheduling. Prepare a checklist and track each service separately.",
+    "tags": ["wedding", "marriage", "planning"]
+  },
+  {
+    "id": 3,
+    "category": "catering",
+    "title": "Catering planning",
+    "content": "Catering planning should consider the number of guests, vegetarian and non-vegetarian preferences, menu selection, serving arrangements and the caterer's quoted per-person price. Calculate the estimate using the confirmed guest count and quoted price.",
+    "tags": ["food", "catering", "veg", "non-veg"]
+  },
+  {
+    "id": 4,
+    "category": "budget",
+    "title": "Event budget management",
+    "content": "Divide the event budget into venue, catering, decoration, photography, videography and other expenses. Compare the sum of estimated costs against the user's budget. Clearly identify unknown or unconfirmed costs.",
+    "tags": ["budget", "cost", "expenses", "money"]
+  },
+  {
+    "id": 5,
+    "category": "venue",
+    "title": "Venue selection",
+    "content": "Choose a venue based on location, guest capacity, accessibility, parking, facilities, availability and quoted rental cost. Verify the details directly with the venue before confirming a booking.",
+    "tags": ["venue", "function hall", "location", "capacity"]
+  },
+  {
+    "id": 6,
+    "category": "decoration",
+    "title": "Event decoration",
+    "content": "Decoration planning can include a stage backdrop, flowers, lighting, entrance decoration, seating arrangements and a selected theme. Finalize the design according to the event type and budget.",
+    "tags": ["decoration", "flowers", "stage", "lighting"]
+  },
+  {
+    "id": 7,
+    "category": "photography",
+    "title": "Photography and videography",
+    "content": "Discuss event coverage, candid photography, group photographs, video coverage, deliverables and delivery timelines with the service provider. Confirm the quotation before selecting the service.",
+    "tags": ["photography", "videography", "camera"]
+  }
+]

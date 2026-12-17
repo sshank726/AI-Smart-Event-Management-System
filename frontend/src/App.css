@@ -1,0 +1,587 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  color: #20243a;
+  overflow-x: hidden;
+
+  background:
+    linear-gradient(
+      rgba(25, 15, 50, 0.48),
+      rgba(40, 20, 65, 0.48)
+    ),
+    url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1920")
+    center center / cover no-repeat fixed;
+}
+
+
+
+.navbar {
+  background: #17172c;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 20px 35px;
+  background: linear-gradient(135deg, #29205c, #7654c9);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 38px;
+}
+
+.hero p {
+  font-size: 17px;
+}
+
+.planner {
+  max-width: 600px;
+  margin: 35px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px #00000012;
+}
+
+.planner h2 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.planner label {
+  display: block;
+  margin-top: 18px;
+  font-weight: bold;
+}
+
+.planner input,
+.planner select {
+  width: 100%;
+  padding: 13px;
+  margin-top: 8px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+}
+
+.planner button {
+  width: 100%;
+  margin-top: 25px;
+  padding: 15px;
+  background: #6846c5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.planner button:hover {
+  background: #5031a5;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+}
+
+
+
+.auth-container {
+  max-width: 420px;
+  margin: 70px auto;
+  padding: 35px;
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 22px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  text-align: center;
+}
+
+.auth-container h1 {
+  color: #6842bd;
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.auth-container h2 {
+  color: #222;
+  margin-bottom: 25px;
+}
+
+.auth-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.auth-tabs button {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #6842bd, #9855e8);
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.auth-tabs button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(104, 66, 189, 0.3);
+}
+.auth-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-container input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  background: white;
+  color: #222;
+}
+
+.auth-container form button {
+  padding: 14px;
+  background: #6842bd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.auth-container button:hover {
+  opacity: 0.85;
+}
+.auth-tabs button {
+  background: linear-gradient(135deg, #6842bd, #9855e8) !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 10px !important;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-tabs button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(104, 66, 189, 0.3);
+}
+
+/* =================================
+   AI EVENT PLANNER - AUTH DESIGN
+================================= */
+
+.auth-page {
+  min-height: 100vh;
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #ffffff;
+}
+
+/* LEFT SIDE - EVENT BACKGROUND */
+
+.auth-left {
+  min-height: 100vh;
+  background:
+    linear-gradient(
+      rgba(25, 15, 40, 0.48),
+      rgba(25, 15, 40, 0.55)
+    ),
+    url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3");
+
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+.auth-left-content {
+  color: white;
+  text-align: center;
+  max-width: 500px;
+}
+
+.auth-left-content h1 {
+  font-size: 46px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.auth-left-content h2 {
+  font-size: 30px;
+  color: white;
+}
+
+.auth-left-content p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: white;
+}
+
+/* RIGHT SIDE - WHITE LOGIN AREA */
+
+.auth-right {
+  min-height: 100vh;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 430px;
+  margin: 0;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.auth-container h1 {
+  color: #6842bd;
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.auth-container h2 {
+  color: #222222;
+  margin-bottom: 25px;
+}
+
+/* INPUT FIELDS */
+
+.auth-container input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 16px;
+  margin-bottom: 15px;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  font-size: 16px;
+  background: #ffffff;
+  color: #222222;
+}
+
+.auth-container input:focus {
+  outline: none;
+  border-color: #6842bd;
+  box-shadow: 0 0 0 3px rgba(104, 66, 189, 0.10);
+}
+
+/* LOGIN AND REGISTER BUTTON */
+
+.auth-container form button {
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, #6842bd, #8955dc);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-container form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(104, 66, 189, 0.25);
+}
+
+/* BOTTOM LOGIN / REGISTER LINK */
+
+.auth-switch-text {
+  margin-top: 22px;
+  color: #555555;
+  font-size: 15px;
+}
+
+.auth-switch-link {
+  background: none;
+  border: none;
+  color: #6842bd;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.auth-switch-link:hover {
+  text-decoration: underline;
+}
+
+/* ERROR MESSAGE */
+
+.auth-container form p {
+  color: #dc2626;
+  font-size: 14px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-left {
+    min-height: 250px;
+    padding: 25px;
+  }
+
+  .auth-left-content h1 {
+    font-size: 32px;
+  }
+
+  .auth-left-content h2 {
+    font-size: 22px;
+  }
+
+  .auth-right {
+    min-height: 550px;
+    padding: 20px;
+  }
+
+  .auth-container {
+    padding: 28px;
+  }
+}
+
+/* ==================================
+   DASHBOARD - PURE WHITE THEME
+================================== */
+
+body {
+  background: #ffffff !important;
+  background-image: none !important;
+  color: #20243a;
+  overflow-x: hidden;
+}
+
+.app {
+  background: #ffffff !important;
+  background-image: none !important;
+  color: #20243a;
+  min-height: 100vh;
+}
+
+/* White navigation bar */
+.navbar {
+  background: #ffffff !important;
+  color: #20243a !important;
+  border-bottom: 1px solid #eeeeee;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+/* White hero section */
+.hero {
+  background: #ffffff !important;
+  background-image: none !important;
+  color: #20243a !important;
+  text-align: center;
+}
+
+/* Headings */
+.app h1,
+.app h2,
+.app h3 {
+  color: #20243a;
+}
+
+/* White event form */
+.event-form,
+.form-container {
+  background: #ffffff !important;
+  color: #20243a;
+  border-radius: 16px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+}
+
+/* White venue sections */
+.venue-list,
+.venue-card {
+  background: #ffffff !important;
+  color: #20243a;
+}
+
+/* Purple buttons */
+.app button {
+  background: #6842bd;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.app button:hover {
+  background: #5633a5;
+}
+
+/* =================================
+   DASHBOARD FORM - WHITE DESIGN
+================================= */
+
+.app {
+  background: #ffffff !important;
+  color: #20243a !important;
+}
+
+.app input,
+.app select,
+.app textarea {
+  background-color: #ffffff !important;
+  color: #20243a !important;
+  border: 1px solid #dedee8 !important;
+  border-radius: 10px !important;
+  padding: 14px !important;
+  font-size: 16px;
+  box-shadow: none !important;
+}
+
+.app input::placeholder,
+.app textarea::placeholder {
+  color: #999999 !important;
+}
+
+.app input:focus,
+.app select:focus,
+.app textarea:focus {
+  outline: none;
+  border-color: #6842bd !important;
+  box-shadow: 0 0 0 3px rgba(104, 66, 189, 0.12) !important;
+}
+
+.app label {
+  color: #20243a !important;
+  font-weight: 600;
+}
+
+.app h1,
+.app h2,
+.app h3 {
+  color: #20243a !important;
+}
+
+/* Event form container */
+.app form {
+  background: #ffffff;
+  color: #20243a;
+}
+
+/* Purple action buttons */
+.app button {
+  background: #6842bd;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  padding: 12px 20px;
+}
+
+/* Light background for venue sections */
+.app .venue-list,
+.app .venue-card {
+  background: #ffffff !important;
+  color: #20243a !important;
+  border: 1px solid #eeeeee;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* Calendar and clock fields */
+
+.app input[type="date"],
+.app input[type="time"] {
+  width: 100%;
+  min-height: 58px;
+  padding: 14px 18px !important;
+  background: #ffffff !important;
+  color: #20243a !important;
+  border: 1px solid #dedee8 !important;
+  border-radius: 12px !important;
+  font-size: 17px;
+  cursor: pointer;
+  color-scheme: light;
+}
+
+.app input[type="date"]:focus,
+.app input[type="time"]:focus {
+  border-color: #6842bd !important;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(104, 66, 189, 0.12) !important;
+}
+.download-pdf-btn {
+  background: #5b35b5;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 15px 0;
+  transition: background 0.3s ease;
+}
+
+.download-pdf-btn:hover {
+  background: #43258f;
+}
+
+.event-cost-summary {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #ffffff;
+  border: 1px solid #e5dcf5;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.event-cost-summary h2 {
+  color: #35205f;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.cost-row,
+.cost-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 14px 5px;
+  border-bottom: 1px solid #eee;
+}
+
+.cost-total {
+  margin-top: 12px;
+  border-top: 2px solid #6741a5;
+  border-bottom: none;
+  color: #6741a5;
+  font-size: 20px;
+  font-weight: bold;
+}
